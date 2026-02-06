@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>404</title>
+
+<style>
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: system-ui, sans-serif;
+  }
+
+  body {
+    height: 100vh;
+    background: #0f0f0f;
+    color: #ffffff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+  }
+
+  .box {
+    text-align: center;
+  }
+
+  h1 {
+    font-size: clamp(6rem, 18vw, 14rem);
+    font-weight: 800;
+  }
+
+  p {
+    opacity: 0.7;
+    margin-top: -10px;
+  }
+
+  .hint {
+    margin-top: 20px;
+    font-size: 0.9rem;
+    opacity: 0.5;
+  }
+</style>
+</head>
+
+<body>
+  <div class="box" id="box">
+    <h1>404</h1>
+    <p>Page Not Found</p>
+    <div class="hint"> TRUST! (don't move your mouse) </div>
+  </div>
+
+<script>
+  const box = document.getElementById("box");
+
+  document.addEventListener("mousemove", () => {
+    const x = Math.random() * (window.innerWidth - 200);
+    const y = Math.random() * (window.innerHeight - 200);
+
+    box.style.position = "absolute";
+    box.style.left = x + "px";
+    box.style.top = y + "px";
+  });
+</script>
+</body>
+</html>
